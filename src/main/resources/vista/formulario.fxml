@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox spacing="30" styleClass="contenedor" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.ludoteca.controlador.FormularioController">
+    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+
+    <VBox spacing="10">
+        <Label styleClass="subtitulo" text="Socio"/>
+        <GridPane hgap="10" vgap="8">
+            <Label text="Socio registrado" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="cmbSocios" prefWidth="220" promptText="(opcional)" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="RUT" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtRut" promptText="12345678-5" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Label text="Nombre completo" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtNombre" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <Label text="Teléfono" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtTelefono" promptText="9 dígitos" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            <Label text="Correo" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtCorreo" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <Label styleClass="subtitulo" text="Arriendo"/>
+        <GridPane hgap="10" vgap="8">
+            <Label text="Código" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtCodigo" promptText="JM-0123" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Tipo" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="cmbTipo" prefWidth="220" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Label text="Título del juego" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtTitulo" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <Label text="Fecha de arriendo" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <DatePicker fx:id="dpFecha" prefWidth="220" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            <Label text="Días (1 a 14)" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtDias" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+            <Label text="Estado" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="cmbEstado" prefWidth="220" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+        </GridPane>
+    </VBox>
+
+    <VBox spacing="10">
+        <Label styleClass="subtitulo" text="Datos propios del tipo"/>
+
+        <Label text="Juego de mesa"/>
+        <GridPane fx:id="panelMesa" hgap="10" vgap="8">
+            <Label text="Jugadores (1 a 12)" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtJugadores" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Duración (10 a 480 min)" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtDuracion" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <Label text="Videojuego"/>
+        <GridPane fx:id="panelVideojuego" hgap="10" vgap="8">
+            <Label text="Consola" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="cmbConsola" prefWidth="160" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Clasificación" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="cmbClasificacion" prefWidth="160" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <Label text="Juego de rol"/>
+        <GridPane fx:id="panelRol" hgap="10" vgap="8">
+            <Label text="Sistema" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="cmbSistema" prefWidth="160" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Libros (1 a 10)" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtLibros" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <Region VBox.vgrow="ALWAYS"/>
+        <HBox alignment="CENTER_RIGHT" spacing="10">
+            <Button text="Guardar" onAction="#guardar" styleClass="boton-principal" defaultButton="true"/>
+            <Button text="Cancelar" onAction="#cancelar" cancelButton="true"/>
+        </HBox>
+    </VBox>
+</HBox>

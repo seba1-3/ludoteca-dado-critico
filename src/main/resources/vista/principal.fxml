@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane styleClass="contenedor" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.ludoteca.controlador.PrincipalController">
+    <top>
+        <VBox spacing="10">
+            <padding><Insets bottom="12"/></padding>
+            <Label styleClass="titulo" text="Ludoteca Dado Crítico"/>
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <TextField fx:id="txtBuscar" HBox.hgrow="ALWAYS"
+                           promptText="Buscar por código, RUT o nombre del socio..."/>
+                <Label text="Tipo:"/>
+                <ComboBox fx:id="cmbFiltroTipo" prefWidth="160"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <TableView fx:id="tablaArriendos">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" minWidth="90"/>
+                <TableColumn fx:id="colTipo" text="Tipo" minWidth="110"/>
+                <TableColumn fx:id="colTitulo" text="Juego" minWidth="170"/>
+                <TableColumn fx:id="colSocio" text="Socio" minWidth="170"/>
+                <TableColumn fx:id="colEstado" text="Estado" minWidth="110"/>
+                <TableColumn fx:id="colCosto" text="Costo total" minWidth="110"/>
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER_LEFT" spacing="12">
+            <padding><Insets top="12"/></padding>
+            <Label fx:id="lblCantidad" styleClass="indicador"/>
+            <Label fx:id="lblTotal" styleClass="indicador"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Agregar" onAction="#agregar" styleClass="boton-principal"/>
+            <Button text="Editar" onAction="#editar"/>
+            <Button text="Renovar" onAction="#renovar"/>
+            <Button text="Eliminar" onAction="#eliminar" styleClass="boton-peligro"/>
+        </HBox>
+    </bottom>
+</BorderPane>

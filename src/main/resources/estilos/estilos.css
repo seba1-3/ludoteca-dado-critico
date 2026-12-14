@@ -1,0 +1,51 @@
+/* Tema ludoteca: madera oscura + dorado */
+.root {
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-font-size: 13px;
+}
+.contenedor { -fx-background-color: #2b2118; -fx-padding: 14; }
+.titulo { -fx-text-fill: #f2c14e; -fx-font-size: 26px; -fx-font-weight: bold; }
+.subtitulo { -fx-text-fill: #f2c14e; -fx-font-size: 15px; -fx-font-weight: bold; }
+.indicador { -fx-text-fill: #f2c14e; -fx-font-weight: bold; }
+.label { -fx-text-fill: #f5e9d4; }
+
+.text-field, .combo-box, .date-picker { -fx-background-radius: 6; }
+.text-field:disabled, .combo-box:disabled { -fx-opacity: 0.55; }
+
+.button {
+    -fx-background-color: #5b3a29;
+    -fx-text-fill: #f5e9d4;
+    -fx-background-radius: 6;
+    -fx-padding: 6 16 6 16;
+    -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: #7a5037; }
+.boton-principal { -fx-background-color: #c98a1b; -fx-text-fill: #2b2118; -fx-font-weight: bold; }
+.boton-principal:hover { -fx-background-color: #e0a22d; }
+.boton-peligro { -fx-background-color: #8c2f2f; }
+.boton-peligro:hover { -fx-background-color: #a83a3a; }
+
+.table-view {
+    -fx-background-color: #3a2c20;
+    -fx-control-inner-background: #3a2c20;
+    -fx-control-inner-background-alt: #3a2c20;
+    -fx-table-cell-border-color: #4a382a;
+    -fx-background-radius: 6;
+}
+.table-view .column-header-background { -fx-background-color: #5b3a29; }
+.table-view .column-header, .table-view .filler { -fx-background-color: #5b3a29; -fx-size: 32; }
+.table-view .column-header .label { -fx-text-fill: #f2c14e; -fx-font-weight: bold; }
+.table-cell { -fx-text-fill: #f5e9d4; }
+
+/* Colores por estado (I2) */
+.table-row-cell.fila-reservado { -fx-background-color: #2f4a63; }
+.table-row-cell.fila-prestamo  { -fx-background-color: #7a5a14; }
+.table-row-cell.fila-devuelto  { -fx-background-color: #34523a; }
+.table-row-cell:selected { -fx-background-color: #f2c14e; }
+.table-row-cell:selected .table-cell { -fx-text-fill: #2b2118; }
+
+.table-row-cell.fila-reservado:selected,
+.table-row-cell.fila-prestamo:selected,
+.table-row-cell.fila-devuelto:selected {
+    -fx-background-color: #f2c14e;
+}
